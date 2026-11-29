@@ -1,6 +1,6 @@
-/* Carrusel de venta: Toyota Yaris 2017. 6 láminas 1080x1350 + historia.
+/* Carrusel de venta: Audi Q5 2013. 6 láminas 1080x1350 + historia.
    Año y precio por el dueño (N20, N20b); km del tablero; quattro y 2.0T por los emblemas; cuero y madera visibles.
-   Placa real tapada con la de Josefine; precio solo por DM.
+   Usa las fotos de web/img/carros/audi-q5-2013 (placa ya tapada allí, N20); precio solo por DM.
    Uso: NODE_PATH=<node_modules con playwright> node herramientas/build/generar-post-q5.js [chakra-petch-700.ttf]
    Salida: web/kit/img/post14-q5-XX.png */
 const { chromium } = require("playwright");
