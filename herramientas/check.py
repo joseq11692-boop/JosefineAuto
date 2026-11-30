@@ -294,9 +294,32 @@ def ingles():
         ok("Versión en inglés", len(d["inv"]) + len(d["pro"]) + len(d["esc"]))
 
 
+# 13. Kit: un post «En venta» no puede ser de un auto ya vendido o retirado de la web
+def kit_vendidos():
+    script = "global.window={};require(process.argv[1]);console.log(JSON.stringify(window.INVENTARIO||[]))"
+    r = subprocess.run(["node", "-e", script, str(WEB / "datos.js")], capture_output=True, text=True)
+    if r.returncode != 0:
+        fallo("Kit al día", f"datos.js no carga: {r.stderr.strip()[:200]}")
+        return
+    inv = json.loads(r.stdout)
+    disponibles = {f"{c.get('marca')} {c.get('modelo')} {c.get('anio')}".lower() for c in inv if c.get("estado") != "vendido"}
+    kit = (WEB / "kit/index.html").read_text(encoding="utf-8")
+    posts = re.findall(r'semana:\s*"([^"]*)",\s*titulo:\s*"([^"]*)"', kit)
+    if not exige("Kit al día", len(posts)):
+        return
+    malos = []
+    for semana, titulo in posts:
+        if "en venta" in semana.lower() and not any(titulo.lower().startswith(d) for d in disponibles):
+            malos.append(f"el post «{titulo}» dice «{semana}» pero ese auto ya no está disponible en la web: márcalo «VENDIDO · ya no publicar»")
+    for m in malos:
+        fallo("Kit al día", m)
+    if not malos:
+        ok("Kit al día", len(posts))
+
+
 def main():
     print("Gate Josefine Auto")
-    for paso in (js, jsons, enlaces, coche, guias, service_worker, inventario, dominio, visitas, copia_web, auto_no_carro, ingles):
+    for paso in (js, jsons, enlaces, coche, guias, service_worker, inventario, dominio, visitas, copia_web, auto_no_carro, ingles, kit_vendidos):
         try:
             paso()
         except Exception as e:  # noqa: BLE001  (si una comprobación revienta, el gate falla cerrado)
