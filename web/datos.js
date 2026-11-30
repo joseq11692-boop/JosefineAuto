@@ -169,7 +169,7 @@ window.INVENTARIO = [
     "km": 106394,
     "transmision": "Automática",
     "precio": 6500,
-    "estado": "disponible",
+    "estado": "vendido",
     "fotos": [
       "img/carros/toyota-yaris-2017/01.jpg",
       "img/carros/toyota-yaris-2017/02.jpg",
