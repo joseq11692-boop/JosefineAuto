@@ -73,7 +73,7 @@ const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top
 const fotoRet = "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "fotos-yaris", "01-retocada.jpg")).toString("base64");
 const VENDIDO = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:900px;background-image:url('${fotoRet}');background-position:center 62%"></div>${top("")}
   <div class="txt" style="bottom:300px"><span class="tag" style="font-size:44px;padding:12px 34px;background:#1F8A4C">Vendido</span><h1>Toyota<br><em>Yaris</em> 2017</h1>${F}
-  <p style="font-size:52px;font-weight:600;line-height:1.25">Gracias por su confianza 🙌</p>
+  <p style="font-size:52px;font-weight:600;line-height:1.25">Gracias por su confianza</p>
   <p style="font-size:38px;line-height:1.35;opacity:.9">A nuestros clientes: gracias por elegir Josefine Auto. ¿Buscas el tuyo? Escríbenos al DM.</p></div>
   <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
 
