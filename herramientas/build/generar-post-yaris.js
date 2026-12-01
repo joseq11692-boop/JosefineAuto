@@ -69,6 +69,12 @@ const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top
   <div class="chips"><span>2017</span><span>106,394 km</span><span>Automático</span><span>Gris</span></div><p style="font-size:44px">💬 DM</p></div>
   <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
 
+const VENDIDO = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:900px;background-image:url('${foto(1)}');background-position:center 62%"></div>${top("")}
+  <div class="txt" style="bottom:300px"><span class="tag" style="font-size:44px;padding:12px 34px">Vendido</span><h1>Toyota<br><em>Yaris</em> 2017</h1>${F}
+  <p style="font-size:52px;font-weight:600;line-height:1.25">Gracias por su confianza 🙌</p>
+  <p style="font-size:38px;line-height:1.35;opacity:.9">A nuestros clientes: gracias por elegir Josefine Auto. ¿Buscas el tuyo? Escríbenos al DM.</p></div>
+  <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
+
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, ignoreHTTPSErrors: true });
@@ -82,6 +88,9 @@ const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top
   await p.setContent(base.replace("<body>", '<body style="height:1920px">') + HIST + "</body></html>", { waitUntil: "networkidle" });
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: path.join(OUT, "post13-yaris-historia.png") });
+  await p.setContent(base.replace("<body>", '<body style="height:1920px">') + VENDIDO + "</body></html>", { waitUntil: "networkidle" });
+  await p.evaluate(() => document.fonts.ready);
+  await p.screenshot({ path: path.join(OUT, "post13-yaris-vendido-historia.png") });
   await b.close();
   console.log("Láminas:", LAMINAS.length);
 })();
