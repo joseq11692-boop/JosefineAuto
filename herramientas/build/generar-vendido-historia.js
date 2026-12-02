@@ -1,6 +1,6 @@
 /* Historia de «Vendido» (1080x1920) para cualquier auto de la web, agradeciendo a los clientes. Sin precio ni datos del comprador.
    Uso: node herramientas/build/generar-vendido-historia.js <id-del-auto> "<Marca>" "<Modelo>" <año> [n.º de foto] [posición de la foto]
-   Ej.: node herramientas/build/generar-vendido-historia.js geely-coolray-2026 Geely Coolray 2026 1 "center 60%"
+   Ej.: node herramientas/build/generar-vendido-historia.js geely-coolray-2026 Geely Coolray 2026 4 "center 45%"
    Salida: web/kit/img/vendido-<id>-historia.png */
 const { chromium } = require("playwright");
 const fs = require("fs");
