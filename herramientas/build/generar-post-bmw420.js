@@ -50,21 +50,21 @@ const F = `<div class="f"><span></span><span></span><span></span><span></span></
 const T = 6;
 
 const LAMINAS = [
-  `<div class="s"><div class="ancha" style="top:200px;height:700px;background-image:url('${foto(1)}');background-position:center 55%"></div>${top(`1/${T}`)}
+  `<div class="s"><div class="ancha" style="top:200px;height:620px;background-image:url('${foto(1)}');background-position:center 55%"></div>${top(`1/${T}`)}
     <div class="txt"><span class="tag">En venta</span><h1>BMW <span style="text-transform:none">420i</span><br><em>Convertible</em></h1>${F}
     <div class="chips"><span>2020</span><span>14,890 km</span><span>Automático</span><span>M Sport</span></div></div>${pie}</div>`,
   `<div class="s"><div class="ancha" style="top:220px;height:640px;background-image:url('${foto(2)}');background-position:center 60%"></div>${top(`2/${T}`)}
     <div class="txt"><h2>Capota de lona<br>para <em>bajar el techo</em></h2>${F}<div class="chips"><span>Color gris</span></div></div>${pie}</div>`,
   `<div class="s"><div class="dos"><div style="background-image:url('${foto(3)}');background-position:30% center"></div><div style="background-image:url('${foto(4)}')"></div></div><div class="velo"></div>${top(`3/${T}`)}
     <div class="txt"><div class="chips"><span>Rines de aleación</span><span>Sensores de parqueo</span></div></div>${pie}</div>`,
-  `<div class="s"><div class="ancha" style="top:180px;height:760px;background-image:url('${foto(5)}');background-position:center 70%"></div>${top(`4/${T}`)}
+  `<div class="s"><div class="ancha" style="top:180px;height:760px;background-image:url('${foto(5)}');background-position:center 100%"></div>${top(`4/${T}`)}
     <div class="txt"><h2>Volante <em>M</em></h2>${F}<div class="chips"><span>Apple CarPlay</span><span>Tablero digital</span></div></div>${pie}</div>`,
   `<div class="s"><div class="ancha" style="top:220px;height:640px;background-image:url('${foto(6)}');background-position:center 60%"></div>${top(`5/${T}`)}
     <div class="txt"><h2>Solo<br><em>14,890</em> km</h2>${F}<div class="chips"><span>Caja automática</span></div></div>${pie}</div>`,
   `<div class="s cta">${top(`6/${T}`)}<div class="txt"><h2>¿Te interesa<br>el BMW <span style="text-transform:none">420i</span>?</h2>${F}<p>Comenta</p><span class="comenta">420i</span>
     <div class="lista"><span>💬 Precio por DM</span></div></div>${pie}</div>`,
 ];
-const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:900px;background-image:url('${foto(1)}');background-position:center 55%"></div>${top("")}
+const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:820px;background-image:url('${foto(1)}');background-position:center 55%"></div>${top("")}
   <div class="txt" style="bottom:300px"><span class="tag">En venta</span><h1>BMW <span style="text-transform:none">420i</span><br><em>Convertible</em></h1>${F}
   <div class="chips"><span>2020</span><span>14,890 km</span><span>Automático</span><span>M Sport</span></div><p style="font-size:44px">💬 DM</p></div>
   <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
