@@ -8,6 +8,7 @@ window.EN = {
     "bmw-x3-m-sport-2014": { destacado: "M Sport package · M steering wheel with paddle shifters · Dual exhaust · TwinPower Turbo engine · Black interior" },
     "mazda-cx-5-2015": { destacado: "SkyActiv engine · Automatic · White · Black interior", defectos: "Scratches on the front right bumper · Small dent on the tailgate" },
     "toyota-corolla-le-2018": { destacado: "LE trim · Sedan · Gray · Alloy wheels" },
+    "bmw-420i-2020": { destacado: "Soft top · M Sport package · Digital instrument cluster · Apple CarPlay · Alloy wheels · Gray", defectos: "Scrape on the lower front bumper (passenger side)" },
     "geely-coolray-2026": { destacado: "Practically new · White · Touchscreen with Apple CarPlay · Leather seats · Alloy wheels" },
     "toyota-yaris-2017": { destacado: "5-door hatchback · E trim · Steering wheel audio controls · Gray", defectos: "Front bumper misaligned at the left corner (driver's side) · Stains on the rear upholstery" },
     "audi-q5-2013": { destacado: "quattro all-wheel drive · 2.0 Turbo engine · Leather seats · Wood trim · White", defectos: "Scuffs on the lower front bumper · Scratches on the rear bumper" },

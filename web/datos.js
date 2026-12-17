@@ -40,6 +40,26 @@ window.BUSCANDO = [
 ];
 
 window.INVENTARIO = [
+  {
+    "id": "bmw-420i-2020",
+    "marca": "BMW",
+    "modelo": "420i Convertible",
+    "anio": 2020,
+    "km": 14890,
+    "transmision": "Automática",
+    "precio": 30000,
+    "estado": "disponible",
+    "fotos": [
+      "img/carros/bmw-420i-2020/01.jpg",
+      "img/carros/bmw-420i-2020/02.jpg",
+      "img/carros/bmw-420i-2020/03.jpg",
+      "img/carros/bmw-420i-2020/04.jpg",
+      "img/carros/bmw-420i-2020/05.jpg",
+      "img/carros/bmw-420i-2020/06.jpg"
+    ],
+    "destacado": "Capota de lona · Paquete M Sport · Tablero digital · Apple CarPlay · Rines de aleación · Color gris",
+    "defectos": "Raspón en la parte baja del parachoques delantero (lado del pasajero)"
+  },
   // {
   //   marca: "Mazda",
   //   modelo: "Mazda3",
