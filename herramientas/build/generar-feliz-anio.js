@@ -46,7 +46,7 @@ i{position:absolute;border-radius:50%;box-shadow:0 0 12px currentColor}
 <div class="bg">${P.map(([f, pos, n, a]) => `<div style="background-image:url(${foto(f)});background-position:${pos}"><p>${n}<span>${a}</span></p></div>`).join("")}</div>${chispas(h)}
 <div class="top"><img src="${FIRMA}" alt=""></div>
 <div class="t"><p>Feliz año</p><b>2027</b><div class="f"><span></span><span></span><span></span><span></span></div>
-<small>Más kilómetros, más proyectos, más historias.<br>Gracias por rodar con nosotros.</small></div>
+<small>Gracias por seguir nuestros proyectos.<br>Les deseamos lo mejor en este próximo año.</small></div>
 <div class="pie"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div>
 </body></html>`;
 
