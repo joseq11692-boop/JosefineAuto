@@ -41,6 +41,25 @@ window.BUSCANDO = [
 
 window.INVENTARIO = [
   {
+    "id": "honda-civic-si-2012",
+    "marca": "Honda",
+    "modelo": "Civic Si Coupé",
+    "anio": 2012,
+    "km": 110000,
+    "transmision": "Manual",
+    "precio": 7000,
+    "estado": "disponible",
+    "fotos": [
+      "img/carros/honda-civic-si-2012/01.jpg",
+      "img/carros/honda-civic-si-2012/02.jpg",
+      "img/carros/honda-civic-si-2012/03.jpg",
+      "img/carros/honda-civic-si-2012/04.jpg",
+      "img/carros/honda-civic-si-2012/05.jpg"
+    ],
+    "destacado": "Motor i-VTEC DOHC · Admisión de aire deportiva · Rines dorados · Pantalla táctil · Pedales deportivos · Color gris",
+    "defectos": "Faros delanteros opacos · Cuero del volante gastado"
+  },
+  {
     "id": "bmw-420i-2020",
     "marca": "BMW",
     "modelo": "420i Convertible",
