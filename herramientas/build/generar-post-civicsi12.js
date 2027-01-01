@@ -52,9 +52,9 @@ const T = 5;
 
 const SI = `Civic <em style="text-transform:none">Si</em>`;
 const LAMINAS = [
-  `<div class="s"><div class="ancha" style="top:210px;height:620px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top(`1/${T}`)}
+  `<div class="s"><div class="ancha" style="top:170px;height:560px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top(`1/${T}`)}
     <div class="txt"><span class="tag">En venta</span><h1>Honda<br>${SI}</h1>${F}
-    <div class="chips"><span>2012</span><span>105,000 km</span><span>Manual 6 vel.</span><span>Motor 2.4</span></div></div>${pie}</div>`,
+    <div class="chips"><span>2012</span><span>105,000 km</span><span>Manual 6 vel.</span><span>Motor 2.4 i-VTEC DOHC</span></div></div>${pie}</div>`,
   `<div class="s"><div class="ancha" style="top:200px;height:560px;background-image:url('${foto(3)}');background-position:center 60%"></div>${top(`2/${T}`)}
     <div class="txt"><h2>Volk Racing<br><em>TE37</em></h2>${F}<div class="chips"><span>Llantas nuevas</span><span>Suspensión Eibach</span><span>Camber ajustable</span></div></div>${pie}</div>`,
   `<div class="s"><div class="dos"><div style="background-image:url('${foto(2)}');background-position:center 60%"></div><div style="background-image:url('${foto(5)}');background-position:center 55%"></div></div><div class="velo"></div><div style="position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(180deg,rgba(20,22,26,.85),rgba(20,22,26,0));z-index:2"></div>${top(`3/${T}`)}
@@ -64,9 +64,9 @@ const LAMINAS = [
   `<div class="s cta">${top(`5/${T}`)}<div class="txt"><h2>¿Te interesa<br>el Civic <span style="text-transform:none">Si</span>?</h2>${F}<p>Comenta</p><span class="comenta">CIVIC</span>
     <div class="lista"><span>✅ Agencia panameña</span><span>✅ Libre para traspaso</span><span>💬 Precio por DM</span></div></div>${pie}</div>`,
 ];
-const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:820px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top("")}
+const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top:250px;height:760px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top("")}
   <div class="txt" style="bottom:300px"><span class="tag">En venta</span><h1>Honda<br>${SI}</h1>${F}
-  <div class="chips"><span>2012</span><span>105,000 km</span><span>Manual 6 vel.</span><span>Motor 2.4</span></div><p style="font-size:44px">💬 Precio por DM</p></div>
+  <div class="chips"><span>2012</span><span>105,000 km</span><span>Manual 6 vel.</span><span>Motor 2.4 i-VTEC DOHC</span></div><p style="font-size:44px">💬 Precio por DM</p></div>
   <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
 
 (async () => {
