@@ -9,7 +9,7 @@ const path = require("path");
 const RAIZ = path.resolve(__dirname, "../..");
 const OUT = path.join(RAIZ, "web", "kit", "img");
 const foto = (f) => "data:image/jpeg;base64," + fs.readFileSync(path.join(RAIZ, "web/img/proyectos", f)).toString("base64");
-const P = [["lancer-evo-vi-gsr-1999.jpg", "center 58%", "LANCER EVO VI GSR", "1999"], ["honda-civic-si-2008.jpg", "center 55%", "HONDA CIVIC Si", "2008"], ["bmw-535i-2012.jpg", "center 60%", "BMW 535i", "2012"]];
+const P = [["lancer-evo-vi-gsr-1999.jpg", "50% 79%;background-size:1700px auto", "LANCER EVO VI GSR", "1999"], ["honda-civic-si-2008.jpg", "center 84%", "HONDA CIVIC Si", "2008"], ["bmw-535i-2012.jpg", "center 44%", "BMW 535i", "2012"]];
 const FIRMA = "data:image/svg+xml;base64," + fs.readFileSync(path.join(RAIZ, "web/img/logo-firma-blanco.svg")).toString("base64");
 
 // Chispas doradas y de la bandera, fijas (misma imagen en cada corrida).
@@ -29,7 +29,7 @@ const html = (h) => `<!doctype html><html><head><meta charset="utf-8"><link href
 body{width:1080px;height:${h}px;overflow:hidden;background:#14161a;color:#fff;position:relative}
 .bg{position:absolute;left:0;right:0;top:${h === 1920 ? 900 : 650}px;display:grid;gap:8px}
 .bg div{position:relative;height:${h === 1920 ? 240 : 195}px;background-size:cover}
-.bg div:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,22,26,.8),rgba(20,22,26,0) 55%)}
+.bg div:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,22,26,.7),rgba(20,22,26,0) 40%)}
 .bg p{position:absolute;left:40px;bottom:14px;z-index:1;font-family:'Chakra Petch',sans-serif;font-size:34px;line-height:1}.bg p span{color:#d9a62a;margin-left:10px}
 i{position:absolute;border-radius:50%;box-shadow:0 0 12px currentColor}
 .top{position:absolute;top:${h === 1920 ? 190 : 60}px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center}
