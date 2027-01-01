@@ -8,7 +8,7 @@ window.EN = {
     "bmw-x3-m-sport-2014": { destacado: "M Sport package · M steering wheel with paddle shifters · Dual exhaust · TwinPower Turbo engine · Black interior" },
     "mazda-cx-5-2015": { destacado: "SkyActiv engine · Automatic · White · Black interior", defectos: "Scratches on the front right bumper · Small dent on the tailgate" },
     "toyota-corolla-le-2018": { destacado: "LE trim · Sedan · Gray · Alloy wheels" },
-    "honda-civic-si-2012": { destacado: "i-VTEC DOHC engine · Sport air intake · Gold wheels · Touchscreen · Sport pedals · Gray", defectos: "Cloudy headlights · Worn steering wheel leather" },
+    "honda-civic-si-2012": { destacado: "2.4 i-VTEC DOHC engine · Premium wheels with new tires · Sport air intake · Multimedia screen · Sport pedals · Gray", defectos: "Cloudy headlights · Worn steering wheel leather" },
     "bmw-420i-2020": { destacado: "Soft top · M Sport package · Digital instrument cluster · Apple CarPlay · Alloy wheels · Gray", defectos: "Scrape on the lower front bumper (passenger side)" },
     "geely-coolray-2026": { destacado: "Practically new · White · Touchscreen with Apple CarPlay · Leather seats · Alloy wheels" },
     "toyota-yaris-2017": { destacado: "5-door hatchback · E trim · Steering wheel audio controls · Gray", defectos: "Front bumper misaligned at the left corner (driver's side) · Stains on the rear upholstery" },

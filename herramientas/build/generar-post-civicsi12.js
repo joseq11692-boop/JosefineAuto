@@ -1,6 +1,6 @@
 /* Carrusel de venta: Honda Civic Si 2012 coupé. 5 láminas 1080x1350 + historia.
    Año, km (110 mil) y precio por el dueño (N25); en Instagram precio por DM (pedido del dueño).
-   Manual por los tres pedales; i-VTEC DOHC por el emblema del costado; admisión y rines dorados a la vista.
+   Manual por los tres pedales; i-VTEC DOHC por el emblema del costado; admisión y rines a la vista; motor 2.4 y «rines de lujo con llantas nuevas» por el dueño (N25).
    Usa las fotos de web/img/carros/honda-civic-si-2012 (sin placas a la vista).
    Uso: node herramientas/build/generar-post-civicsi12.js [chakra-petch-700.ttf]
    Salida: web/kit/img/post17-civicsi-XX.png y post17-civicsi-historia.png */
@@ -54,19 +54,19 @@ const SI = `Civic <em style="text-transform:none">Si</em>`;
 const LAMINAS = [
   `<div class="s"><div class="ancha" style="top:210px;height:620px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top(`1/${T}`)}
     <div class="txt"><span class="tag">En venta</span><h1>Honda<br>${SI}</h1>${F}
-    <div class="chips"><span>2012</span><span>110,000 km</span><span>Manual</span><span>Coupé</span></div></div>${pie}</div>`,
+    <div class="chips"><span>2012</span><span>110,000 km</span><span>Manual</span><span>Motor 2.4</span></div></div>${pie}</div>`,
   `<div class="s"><div class="ancha" style="top:220px;height:640px;background-image:url('${foto(3)}');background-position:center 60%"></div>${top(`2/${T}`)}
-    <div class="txt"><h2>Rines<br><em>dorados</em></h2>${F}<div class="chips"><span>Color gris</span><span>i-VTEC DOHC</span></div></div>${pie}</div>`,
-  `<div class="s"><div class="dos"><div style="background-image:url('${foto(2)}');background-position:center 60%"></div><div style="background-image:url('${foto(5)}');background-position:center 55%"></div></div><div class="velo"></div>${top(`3/${T}`)}
-    <div class="txt"><h2>Motor <em style="text-transform:none">i-VTEC</em></h2><div class="chips"><span>Admisión de aire deportiva</span></div></div>${pie}</div>`,
+    <div class="txt"><h2>Rines<br><em>de lujo</em></h2>${F}<div class="chips"><span>Llantas nuevas</span><span>Color gris</span></div></div>${pie}</div>`,
+  `<div class="s"><div class="dos"><div style="background-image:url('${foto(2)}');background-position:center 60%"></div><div style="background-image:url('${foto(5)}');background-position:center 55%"></div></div><div class="velo"></div><div style="position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(180deg,rgba(20,22,26,.85),rgba(20,22,26,0));z-index:2"></div>${top(`3/${T}`)}
+    <div class="txt"><h2>Motor <em>2.4</em></h2><div class="chips"><span>i-VTEC DOHC</span><span>Admisión de aire deportiva</span></div></div>${pie}</div>`,
   `<div class="s"><div class="ancha" style="top:180px;height:760px;background-image:url('${foto(4)}');background-position:center 45%"></div>${top(`4/${T}`)}
-    <div class="txt"><h2>Caja <em>manual</em></h2>${F}<div class="chips"><span>Pantalla táctil</span><span>Pedales deportivos</span></div></div>${pie}</div>`,
+    <div class="txt"><h2>Caja <em>manual</em></h2>${F}<div class="chips"><span>Pantalla multimedia</span><span>Pedales deportivos</span></div></div>${pie}</div>`,
   `<div class="s cta">${top(`5/${T}`)}<div class="txt"><h2>¿Te interesa<br>el Civic <span style="text-transform:none">Si</span>?</h2>${F}<p>Comenta</p><span class="comenta">CIVIC</span>
     <div class="lista"><span>💬 Precio por DM</span></div></div>${pie}</div>`,
 ];
 const HIST = `<div class="s" style="height:1920px"><div class="ancha" style="top:300px;height:820px;background-image:url('${foto(1)}');background-position:center 50%"></div>${top("")}
   <div class="txt" style="bottom:300px"><span class="tag">En venta</span><h1>Honda<br>${SI}</h1>${F}
-  <div class="chips"><span>2012</span><span>110,000 km</span><span>Manual</span><span>Coupé</span></div><p style="font-size:44px">💬 Precio por DM</p></div>
+  <div class="chips"><span>2012</span><span>110,000 km</span><span>Manual</span><span>Motor 2.4</span></div><p style="font-size:44px">💬 Precio por DM</p></div>
   <div class="pie" style="bottom:200px"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div></div>`;
 
 (async () => {
