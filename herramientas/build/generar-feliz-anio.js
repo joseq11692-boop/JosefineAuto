@@ -44,9 +44,9 @@ i{position:absolute;border-radius:50%;box-shadow:0 0 12px currentColor}
 .pie{position:absolute;bottom:${h === 1920 ? 200 : 56}px;left:70px;right:70px;display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:26px;letter-spacing:.08em}
 </style></head><body>
 <div class="bg">${P.map(([f, pos, n, a]) => `<div style="background-image:url(${foto(f)});background-position:${pos}"><p>${n}<span>${a}</span></p></div>`).join("")}</div>${chispas(h)}
-<div class="top"><img src="${FIRMA}" alt=""><span>PANAMÁ 🇵🇦</span></div>
+<div class="top"><img src="${FIRMA}" alt=""></div>
 <div class="t"><p>Feliz año</p><b>2027</b><div class="f"><span></span><span></span><span></span><span></span></div>
-<small>Gracias por seguir nuestros proyectos.<br>Que este año llegue con mucho camino.</small></div>
+<small>Más kilómetros, más proyectos, más historias.<br>Gracias por rodar con nosotros.</small></div>
 <div class="pie"><span>@josefineauto</span><span>JOSEFINEAUTO.COM</span></div>
 </body></html>`;
 
